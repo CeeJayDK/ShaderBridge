@@ -254,7 +254,8 @@ header::after
 .pane-title.out { color: var(--success); }
 .pane-actions   { display: flex; gap: 8px; }
 
-button
+button,
+.button-link
 {
 	font-family:    var(--mono);
 	font-size:      0.72rem;
@@ -267,7 +268,10 @@ button
 	cursor:         pointer;
 	transition:     all 0.15s;
 }
-button:hover           { border-color: var(--accent);  color: var(--accent);  }
+button:hover,
+.button-link:hover     { border-color: var(--accent);  color: var(--accent);  }
+/* a link that looks and lights up like the buttons */
+.button-link           { display: inline-flex; align-items: center; text-decoration: none; }
 button.primary         { border-color: var(--accent);  color: var(--accent);  }
 button.primary:hover   { background: var(--accent);  color: #000; }
 button.secondary       { border-color: var(--accent2); color: var(--accent2); }
